@@ -1,0 +1,5 @@
+[book]
+authors = ["Hans Christian von Stockhausen"]
+language = "en"
+src = "src"
+title = "Nixos Book"
